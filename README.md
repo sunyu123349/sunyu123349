@@ -4,8 +4,6 @@
 
 **AI × R&D Recruiting** · Multimodal · LLM · AI Infra · WAM · E2E
 
-*Bringing AI into every step of recruiting — while keeping judgment human*
-
 [![GitHub](https://img.shields.io/badge/GitHub-sunyu123349-181717?style=flat&logo=github&logoColor=white)](https://github.com/sunyu123349)
 [![Email](https://img.shields.io/badge/Email-yusun01%40pony.ai-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yusun01@pony.ai)
 [![WeChat](https://img.shields.io/badge/WeChat-15998408837-07C160?style=flat&logo=wechat&logoColor=white)](#)
