@@ -26,7 +26,9 @@ I'm a recruiter focused on R&D hiring, turning AI into real, repeatable workflow
 
 ### 🚗 Pony.ai — R&D Recruiter
 **Feb 2026 – Present** · Full-time · Beijing, China · On-site
+
 https://careers.pony.ai（社招）/ & https://campus.pony.ai/（校招）
+
 Hiring in Autonomous Driving — Perception · Planning & Control (PnC) · End-to-End (E2E) · World Model · MLLM
 
 ### 🎥 Kuaishou — Recruiter (Intern)
