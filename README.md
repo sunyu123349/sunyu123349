@@ -2,7 +2,7 @@
 
 # Hi, I'm Yu Sun 👋
 
-**AI × R&D Recruiting** · Multimodal · LLM · AI Infra · WAM · E2E
+**AI × R&D Recruiting** · MLLM · LLM · AI Infra · WAM · E2E
 
 [![GitHub](https://img.shields.io/badge/GitHub-sunyu123349-181717?style=flat&logo=github&logoColor=white)](https://github.com/sunyu123349)
 [![Email](https://img.shields.io/badge/Email-yusun01%40pony.ai-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yusun01@pony.ai)
